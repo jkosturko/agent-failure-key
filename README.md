@@ -35,6 +35,9 @@ A catalog of failure modes in AI-orchestrated agent systems. Grounded in logged 
 
 </div>
 
+#### Outside This Fleet
+In Anthropic's computer-use demo, a shell command that failed without an error message reached the model as a success. That can end in [#10 Claimed Completion Without Verification](#10-claimed-completion-without-verification). The author submitted [a fix with regression tests](https://github.com/anthropics/claude-quickstarts/pull/536), open for review as of December 2026.
+
 #### Three Ways In
 The **[mode index](#mode-index)** is the whole territory at a glance. **[The False-Success Key](#did-it-actually-happen-the-false-success-key)** walks a live case from what you observed. **[Symptom lookup](#symptom-lookup)** starts from a symptom you can already name.
 
@@ -2001,6 +2004,8 @@ Kosturko, J. (2026). *An Identification Key for Agent Failures*, v1.0.
 ```
 
 ## Changelog
+
+**December 2026.** Added a link to a fix submitted outside this fleet. No modes changed, still v1.0.
 
 **v1.0 (August 2026).** First public release: 36 modes, the False-Success Key, and the symptom lookup.
 
